@@ -1,0 +1,24 @@
+# Entorno
+.venv/
+.env
+*.env
+
+# Compilados
+__pycache__/
+*.py[cod]
+*.so
+
+# Notebooks
+.ipynb_checkpoints/
+notebooks/*-checkpoint.ipynb
+
+# Archivos temporales
+.DS_Store
+Thumbs.db
+*.swp
+
+# Datos derivados (mantén data/raw versionado manualmente)
+data/processed/
+data/interim/
+outputs/
+reports/figures/

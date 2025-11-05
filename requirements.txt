@@ -1,0 +1,10 @@
+pandas==2.1.4
+numpy==1.26.4
+matplotlib==3.8.2
+seaborn==0.13.2
+plotly==5.18.0
+scipy==1.11.4
+statsmodels==0.14.1
+pandera==0.17.2
+great_expectations==0.18.8
+multimethod<2.0
